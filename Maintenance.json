@@ -6,11 +6,9 @@
   },
   "notice": {
     "enabled": true,
-    "id": "notice_001",
     "title": "Welcome to A NET VPN",
-    "message": "Fast, private & secure connection is ready. Tap Quick Connect to start!",
-    "buttonText": "Got it",
+    "message": "Fast, private & secure connection is ready.",
+    "buttonText": "OK",
     "actionUrl": ""
   }
 }
-
