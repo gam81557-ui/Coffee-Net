@@ -1,1 +1,16 @@
+{
+  "maintenance": {
+    "enabled": false,
+    "title": "System Maintenance",
+    "message": "A NET VPN is currently undergoing scheduled maintenance. Please check back shortly."
+  },
+  "notice": {
+    "enabled": true,
+    "id": "notice_001",
+    "title": "Welcome to A NET VPN",
+    "message": "Fast, private & secure connection is ready. Tap Quick Connect to start!",
+    "buttonText": "Got it",
+    "actionUrl": ""
+  }
+}
 
