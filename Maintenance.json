@@ -12,7 +12,7 @@
     "actionUrl": ""
   },
   "ads": {
-    "enabled": false,
+    "enabled": true,
     "unityGameId": "800487776",
     "rewardedPlacementId": "BP_Rewarded_Android",
     "bannerPlacementId": "BP_Banner_Android",
