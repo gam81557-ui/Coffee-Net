@@ -15,6 +15,7 @@
     "enabled": true,
     "unityGameId": "800487776",
     "rewardedPlacementId": "BP_Rewarded_Android",
+    "interstitialPlacementId": "BP_Interstitial_Android",
     "bannerPlacementId": "BP_Banner_Android",
     "testMode": false,
     "sessionMinutesPerAd": 180,
