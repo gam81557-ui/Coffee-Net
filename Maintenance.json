@@ -20,5 +20,11 @@
     "sessionMinutesPerAd": 180,
     "multiAdCount": 2,
     "multiAdMinutes": 360
+  },
+  "support": {
+    "enabled": true,
+    "title": "Buy me a coffee",
+    "subtitle": "Support A NET VPN via Telegram (@Kham_Jai)",
+    "url": "https://t.me"
   }
 }
