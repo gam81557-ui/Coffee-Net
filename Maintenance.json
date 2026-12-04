@@ -10,5 +10,15 @@
     "message": "Fast, private & secure connection is ready.",
     "buttonText": "OK",
     "actionUrl": ""
+  },
+  "ads": {
+    "enabled": true,
+    "unityGameId": "800487776",
+    "rewardedPlacementId": "BP_Rewarded_Android",
+    "bannerPlacementId": "BP_Banner_Android",
+    "testMode": false,
+    "sessionMinutesPerAd": 180,
+    "multiAdCount": 2,
+    "multiAdMinutes": 360
   }
 }
